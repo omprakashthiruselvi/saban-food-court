@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="SABAN Cafe — Taste in High Ways">
+  <defs>
+    <!-- Curved bottom arc for "TASTE IN HIGH WAYS" -->
+    <path id="bottomArc" d="M 38 134 A 83 83 0 0 0 202 134" fill="none" />
+  </defs>
+
+  <!-- Outer alternating yellow & white segmented ring (from real storefront signage) -->
+  <circle cx="120" cy="120" r="118" fill="#141210" />
+  <circle cx="120" cy="120" r="109" fill="none" stroke="#facc15" stroke-width="11" stroke-dasharray="42.8 42.8" transform="rotate(-112.5 120 120)" />
+  <circle cx="120" cy="120" r="109" fill="none" stroke="#ffffff" stroke-width="11" stroke-dasharray="42.8 42.8" transform="rotate(-69.7 120 120)" />
+
+  <!-- Crisp black inner badge & subtle warm gold hairline ring -->
+  <circle cx="120" cy="120" r="101" fill="#0d0b0a" />
+  <circle cx="120" cy="120" r="97" fill="none" stroke="rgba(250, 204, 21, 0.28)" stroke-width="1.5" />
+
+  <!-- Stylized coffee cup & steam accent above the 'B' -->
+  <g transform="translate(115, 51)" fill="none" stroke="#facc15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 17h14v4a7 7 0 0 1-14 0v-4Z" fill="#facc15" stroke="none" />
+    <path d="M19 18h2.6a2.6 2.6 0 0 1 0 5.2H19" stroke-width="2.1" />
+    <path d="M3 29.5h18" stroke-width="2.1" />
+    <path d="M9 12.5c0-2.6 2.2-3 2.2-5.6" stroke-width="2" />
+    <path d="M14.5 12.5c0-2.6 2.2-3 2.2-5.6" stroke-width="2" />
+  </g>
+
+  <!-- Bold uppercase yellow SABAN wordmark -->
+  <text x="120" y="128"
+        text-anchor="middle"
+        font-family="'Plus Jakarta Sans', 'Arial Black', Impact, sans-serif"
+        font-size="47"
+        font-weight="800"
+        letter-spacing="2.5"
+        fill="#facc15">SABAN</text>
+
+  <!-- Rounded lowercase yellow cafe -->
+  <text x="120" y="160"
+        text-anchor="middle"
+        font-family="'Fraunces', 'Plus Jakarta Sans', Georgia, sans-serif"
+        font-size="33"
+        font-weight="700"
+        letter-spacing="1"
+        fill="#facc15">cafe</text>
+
+  <!-- Smaller uppercase white tagline along bottom arc -->
+  <text font-family="'Plus Jakarta Sans', Arial, sans-serif"
+        font-size="11.5"
+        font-weight="700"
+        letter-spacing="2.4"
+        fill="#ffffff">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">TASTE IN HIGH WAYS</textPath>
+  </text>
+</svg>
